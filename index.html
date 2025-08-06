@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerCompass - Your Future Starts Here</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h2>CareerCompass</h2>
+                </div>
+                <nav class="nav">
+                    <a href="#home" class="nav-link active">Home</a>
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#services" class="nav-link">Services</a>
+                    <a href="#resources" class="nav-link">Resources</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </nav>
+                <button class="theme-toggle" id="themeToggle">
+                    <span class="theme-icon">🌙</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Homepage -->
+    <main id="homepage" class="page active">
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="hero-title">Your Future Starts Here</h1>
+                    <p class="hero-subtitle">Find Your Perfect Career Path</p>
+                    <p class="hero-description">Empowering students to make informed career decisions through personalized guidance and comprehensive resources</p>
+                </div>
+                
+                <div class="career-form-container">
+                    <div class="card">
+                        <div class="card__body">
+                            <h3>Discover Your Ideal Career Path</h3>
+                            <form id="careerForm" class="career-form">
+                                <div class="form-group">
+                                    <label class="form-label" for="fullName">Full Name *</label>
+                                    <input type="text" id="fullName" name="fullName" class="form-control" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label class="form-label" for="email">Email ID *</label>
+                                    <input type="email" id="email" name="email" class="form-control" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label class="form-label" for="phone">Phone Number</label>
+                                    <input type="tel" id="phone" name="phone" class="form-control">
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label class="form-label" for="educationLevel">Current Education Level *</label>
+                                    <select id="educationLevel" name="educationLevel" class="form-control" required>
+                                        <option value="">Select your education level</option>
+                                        <option value="class-10th">Class 10th</option>
+                                        <option value="class-12th">Class 12th</option>
+                                        <option value="undergraduate">Undergraduate</option>
+                                        <option value="postgraduate">Postgraduate</option>
+                                        <option value="phd-doctorate">PhD/Doctorate</option>
+                                        <option value="working-professional">Working Professional</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label class="form-label" for="age">Age</label>
+                                    <input type="number" id="age" name="age" class="form-control" min="15" max="60">
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label class="form-label" for="location">Location/State</label>
+                                    <select id="location" name="location" class="form-control">
+                                        <option value="">Select your state</option>
+                                        <option value="delhi">Delhi</option>
+                                        <option value="mumbai">Mumbai</option>
+                                        <option value="bangalore">Bangalore</option>
+                                        <option value="chennai">Chennai</option>
+                                        <option value="hyderabad">Hyderabad</option>
+                                        <option value="pune">Pune</option>
+                                        <option value="kolkata">Kolkata</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label class="form-label">Areas of Interest</label>
+                                    <div class="checkbox-group">
+                                        <label class="checkbox-label">
+                                            <input type="checkbox" name="interests" value="technology"> Technology
+                                        </label>
+                                        <label class="checkbox-label">
+                                            <input type="checkbox" name="interests" value="healthcare"> Healthcare
+                                        </label>
+                                        <label class="checkbox-label">
+                                            <input type="checkbox" name="interests" value="finance"> Finance
+                                        </label>
+                                        <label class="checkbox-label">
+                                            <input type="checkbox" name="interests" value="arts"> Arts & Design
+                                        </label>
+                                        <label class="checkbox-label">
+                                            <input type="checkbox" name="interests" value="business"> Business
+                                        </label>
+                                        <label class="checkbox-label">
+                                            <input type="checkbox" name="interests" value="education"> Education
+                                        </label>
+                                    </div>
+                                </div>
+                                
+                                <button type="submit" class="btn btn--primary btn--full-width">Get Career Guidance</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Career After 10th Page -->
+    <main id="career-after-10th" class="page">
+        <div class="container">
+            <div class="page-header">
+                <h1>Career Options After 10th Standard</h1>
+                <p>Choose the right stream and set the foundation for your future career</p>
+            </div>
+            
+            <div class="career-options">
+                <div class="card career-card">
+                    <div class="card__body">
+                        <h3>Science Stream</h3>
+                        <p><strong>Career Options:</strong> Engineering, Medical, Research, Technology</p>
+                        <p><strong>Requirements:</strong> Strong in Math/Physics/Chemistry/Biology</p>
+                        <p><strong>Growth:</strong> High demand in STEM fields</p>
+                        <button class="btn btn--primary" onclick="openModal('science-modal')">Learn More</button>
+                    </div>
+                </div>
+                
+                <div class="card career-card">
+                    <div class="card__body">
+                        <h3>Commerce Stream</h3>
+                        <p><strong>Career Options:</strong> CA, Banking, Finance, Business Management</p>
+                        <p><strong>Requirements:</strong> Good with numbers and business concepts</p>
+                        <p><strong>Growth:</strong> Steady growth in financial sector</p>
+                        <button class="btn btn--primary" onclick="openModal('commerce-modal')">Learn More</button>
+                    </div>
+                </div>
+                
+                <div class="card career-card">
+                    <div class="card__body">
+                        <h3>Arts/Humanities Stream</h3>
+                        <p><strong>Career Options:</strong> Law, Journalism, Psychology, Social Work</p>
+                        <p><strong>Requirements:</strong> Strong communication and analytical skills</p>
+                        <p><strong>Growth:</strong> Diverse opportunities in creative fields</p>
+                        <button class="btn btn--primary" onclick="openModal('arts-modal')">Learn More</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="action-buttons">
+                <button class="btn btn--secondary">Book Counseling Session</button>
+                <button class="btn btn--outline">Download Career Guide</button>
+                <button class="btn btn--outline">Take Assessment Test</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Career After 12th Page -->
+    <main id="career-after-12th" class="page">
+        <div class="container">
+            <div class="page-header">
+                <h1>Career Options After 12th Standard</h1>
+                <p>Explore higher education and professional courses</p>
+            </div>
+            
+            <div class="career-options">
+                <div class="card career-card">
+                    <div class="card__body">
+                        <h3>Engineering</h3>
+                        <p><strong>Specializations:</strong> Computer Science, Mechanical, Civil, Electrical</p>
+                        <p><strong>Entrance Exams:</strong> JEE Main, JEE Advanced, State Engineering Exams</p>
+                        <p><strong>Salary Range:</strong> ₹3-50 LPA starting</p>
+                        <button class="btn btn--primary" onclick="openModal('engineering-modal')">Learn More</button>
+                    </div>
+                </div>
+                
+                <div class="card career-card">
+                    <div class="card__body">
+                        <h3>Medical</h3>
+                        <p><strong>Specializations:</strong> MBBS, BDS, BAMS, Nursing</p>
+                        <p><strong>Entrance Exams:</strong> NEET, AIIMS, JIPMER</p>
+                        <p><strong>Salary Range:</strong> ₹5-30 LPA starting</p>
+                        <button class="btn btn--primary" onclick="openModal('medical-modal')">Learn More</button>
+                    </div>
+                </div>
+                
+                <div class="card career-card">
+                    <div class="card__body">
+                        <h3>Commerce & Management</h3>
+                        <p><strong>Specializations:</strong> B.Com, BBA, CA, CS</p>
+                        <p><strong>Entrance Exams:</strong> DU JAT, IPM, SET</p>
+                        <p><strong>Salary Range:</strong> ₹2-20 LPA starting</p>
+                        <button class="btn btn--primary" onclick="openModal('commerce12-modal')">Learn More</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="action-buttons">
+                <button class="btn btn--secondary">Book Counseling Session</button>
+                <button class="btn btn--outline">Download Career Guide</button>
+                <button class="btn btn--outline">Take Assessment Test</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Career After Graduation Page -->
+    <main id="career-after-graduation" class="page">
+        <div class="container">
+            <div class="page-header">
+                <h1>Career Options After Graduation</h1>
+                <p>Job market analysis and higher studies opportunities</p>
+            </div>
+            
+            <div class="career-options">
+                <div class="card career-card">
+                    <div class="card__body">
+                        <h3>Information Technology</h3>
+                        <p><strong>Roles:</strong> Software Developer, Data Scientist, AI Engineer, Cybersecurity Analyst</p>
+                        <p><strong>Skills:</strong> Programming, Problem Solving, Analytical Thinking</p>
+                        <p><strong>Growth:</strong> 25% annually - Very High demand</p>
+                        <p><strong>Salary:</strong> ₹3-25 LPA</p>
+                        <button class="btn btn--primary" onclick="openModal('tech-modal')">Learn More</button>
+                    </div>
+                </div>
+                
+                <div class="card career-card">
+                    <div class="card__body">
+                        <h3>Finance & Banking</h3>
+                        <p><strong>Roles:</strong> Financial Analyst, Investment Banker, Risk Manager, Portfolio Manager</p>
+                        <p><strong>Skills:</strong> Financial Modeling, Analytics, Communication</p>
+                        <p><strong>Growth:</strong> 15% annually - High demand</p>
+                        <p><strong>Salary:</strong> ₹4-30 LPA</p>
+                        <button class="btn btn--primary" onclick="openModal('finance-modal')">Learn More</button>
+                    </div>
+                </div>
+                
+                <div class="card career-card">
+                    <div class="card__body">
+                        <h3>Government Jobs</h3>
+                        <p><strong>Categories:</strong> SSC, Banking, Railways, UPSC</p>
+                        <p><strong>Benefits:</strong> Job security, pension, medical benefits</p>
+                        <p><strong>Salary:</strong> ₹2-15 LPA</p>
+                        <button class="btn btn--primary" onclick="openModal('government-modal')">Learn More</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="action-buttons">
+                <button class="btn btn--secondary">Book Counseling Session</button>
+                <button class="btn btn--outline">Download Career Guide</button>
+                <button class="btn btn--outline">Take Assessment Test</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Career After Masters Page -->
+    <main id="career-after-masters" class="page">
+        <div class="container">
+            <div class="page-header">
+                <h1>Career Options After Masters</h1>
+                <p>Specialized paths and leadership opportunities</p>
+            </div>
+            
+            <div class="career-options">
+                <div class="card career-card">
+                    <div class="card__body">
+                        <h3>Management & Leadership</h3>
+                        <p><strong>Specializations:</strong> MBA General, MBA Finance, MBA Marketing</p>
+                        <p><strong>Career Paths:</strong> Consultant, Product Manager, Director</p>
+                        <p><strong>Salary Range:</strong> ₹8-35 LPA</p>
+                        <button class="btn btn--primary" onclick="openModal('management-modal')">Learn More</button>
+                    </div>
+                </div>
+                
+                <div class="card career-card">
+                    <div class="card__body">
+                        <h3>Research & Academia</h3>
+                        <p><strong>Specializations:</strong> MSc, MA, MTech, Research</p>
+                        <p><strong>Career Paths:</strong> Research Scientist, Professor, Industry R&D</p>
+                        <p><strong>Salary Range:</strong> ₹5-20 LPA</p>
+                        <button class="btn btn--primary" onclick="openModal('research-modal')">Learn More</button>
+                    </div>
+                </div>
+                
+                <div class="card career-card">
+                    <div class="card__body">
+                        <h3>Specialized Consulting</h3>
+                        <p><strong>Areas:</strong> Strategy, Technology, Finance, HR</p>
+                        <p><strong>Career Paths:</strong> Senior Consultant, Practice Lead, Partner</p>
+                        <p><strong>Salary Range:</strong> ₹10-40 LPA</p>
+                        <button class="btn btn--primary" onclick="openModal('consulting-modal')">Learn More</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="action-buttons">
+                <button class="btn btn--secondary">Book Counseling Session</button>
+                <button class="btn btn--outline">Download Career Guide</button>
+                <button class="btn btn--outline">Take Assessment Test</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- PhD Career Options Page -->
+    <main id="phd-career-options" class="page">
+        <div class="container">
+            <div class="page-header">
+                <h1>PhD Career Options</h1>
+                <p>Academic positions, research, and consulting opportunities</p>
+            </div>
+            
+            <div class="career-options">
+                <div class="card career-card">
+                    <div class="card__body">
+                        <h3>Academic Positions</h3>
+                        <p><strong>Roles:</strong> Professor, Assistant Professor, Research Fellow</p>
+                        <p><strong>Growth:</strong> Academic ladder progression</p>
+                        <p><strong>Salary:</strong> ₹6-25 LPA</p>
+                        <button class="btn btn--primary" onclick="openModal('academic-modal')">Learn More</button>
+                    </div>
+                </div>
+                
+                <div class="card career-card">
+                    <div class="card__body">
+                        <h3>Industry Research & Development</h3>
+                        <p><strong>Roles:</strong> R&D Scientist, Innovation Manager, Technical Consultant</p>
+                        <p><strong>Growth:</strong> Leadership in innovation</p>
+                        <p><strong>Salary:</strong> ₹8-35 LPA</p>
+                        <button class="btn btn--primary" onclick="openModal('industry-research-modal')">Learn More</button>
+                    </div>
+                </div>
+                
+                <div class="card career-card">
+                    <div class="card__body">
+                        <h3>Policy & Strategy Consulting</h3>
+                        <p><strong>Roles:</strong> Policy Advisor, Strategy Consultant, Think Tank Researcher</p>
+                        <p><strong>Growth:</strong> Influence on policy and strategy</p>
+                        <p><strong>Salary:</strong> ₹10-40 LPA</p>
+                        <button class="btn btn--primary" onclick="openModal('policy-modal')">Learn More</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="action-buttons">
+                <button class="btn btn--secondary">Book Counseling Session</button>
+                <button class="btn btn--outline">Download Career Guide</button>
+                <button class="btn btn--outline">Take Assessment Test</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Our Mission</h4>
+                    <p>Empowering students to make informed career decisions through personalized guidance and comprehensive resources</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Our Vision</h4>
+                    <p>Building a bridge between education and careers, ensuring every student finds their perfect path</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Us</h4>
+                    <p>Email: info@careercompass.com</p>
+                    <p>Phone: +91-8077737879</p>
+                    <p>Address: Career Guidance Center, Education Hub, Aligarh</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" target="_blank">Facebook</a>
+                        <a href="#" target="_blank">Twitter</a>
+                        <a href="#" target="_blank">LinkedIn</a>
+                        <a href="#" target="_blank">Instagram</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 CareerCompass. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal Template -->
+    <div id="modal" class="modal hidden">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modal-title"></h3>
+                <button class="modal-close" onclick="closeModal()">&times;</button>
+            </div>
+            <div class="modal-body" id="modal-body">
+                <!-- Modal content will be inserted here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
